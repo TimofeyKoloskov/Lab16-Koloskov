@@ -133,42 +133,69 @@
 // .ToList();
 // Console.WriteLine($"Задачи: №{assigned[0]} и №{assigned[1]}");
 
-int[] numbers = { 2, 3, 4, 5 };
+// int[] numbers = { 2, 3, 4, 5 };
 
-for (int i = 0; i < numbers.Length / 2; i++)
-{
-    int oppositeIndex = numbers.Length - 1 - i;
-    int temp = numbers[i];
-    numbers[i] = numbers[oppositeIndex];
-    numbers[oppositeIndex] = temp;
-}
-for (int i = 0; i < numbers.Length; i++)
+// for (int i = 0; i < numbers.Length / 2; i++)
+// {
+//     int oppositeIndex = numbers.Length - 1 - i;
+//     int temp = numbers[i];
+//     numbers[i] = numbers[oppositeIndex];
+//     numbers[oppositeIndex] = temp;
+// }
+// for (int i = 0; i < numbers.Length; i++)
+//         {
+//             Console.WriteLine(numbers[i] + " ");
+//         }
+
+// static int[] SquareAll(int[] numbers)
+//     {
+//         int[] result = new int[numbers.Length];
+//         for (int i = 0; i < numbers.Length; i++)
+//         {
+//             result[i] = numbers[i] * numbers[i];
+//         }
+//         return result;
+//     }
+
+
+// int[] originalArray = { 1, 2, 3, 4, 5 };
+//         int[] squaredArray = SquareAll(originalArray);
+
+//         for (int i = 0; i < originalArray.Length; i++)
+//         {
+//             Console.Write(originalArray[i] + " ");
+//         }
+//         Console.WriteLine();
+
+//         for (int i = 0; i < squaredArray.Length; i++)
+//         {
+//             Console.Write(squaredArray[i] + " ");
+//         }
+//         Console.WriteLine();
+
+string[] names = { "Анна", "Борис", "Виктор", "Галина" };
+        int[] scores = { 85, 92, 78, 95 };
+
+        for (int i = 0; i < scores.Length - 1; i++)
         {
-            Console.WriteLine(numbers[i] + " ");
+            for (int j = 0; j < scores.Length - 1 - i; j++)
+            {
+                if (scores[j] < scores[j + 1]) 
+                {
+                    int tempScore = scores[j];
+                    scores[j] = scores[j + 1];
+                    scores[j + 1] = tempScore;
+
+                    string tempName = names[j];
+                    names[j] = names[j + 1];
+                    names[j + 1] = tempName;
+                    
+                }
+            }
         }
 
-static int[] SquareAll(int[] numbers)
-    {
-        int[] result = new int[numbers.Length];
-        for (int i = 0; i < numbers.Length; i++)
+        Console.WriteLine("Итоговый рейтинг:");
+        for (int i = 0; i < names.Length; i++)
         {
-            result[i] = numbers[i] * numbers[i];
+            Console.WriteLine($"{i + 1}. {names[i]} — {scores[i]}");
         }
-        return result;
-    }
-
-
-int[] originalArray = { 1, 2, 3, 4, 5 };
-        int[] squaredArray = SquareAll(originalArray);
-
-        for (int i = 0; i < originalArray.Length; i++)
-        {
-            Console.Write(originalArray[i] + " ");
-        }
-        Console.WriteLine();
-
-        for (int i = 0; i < squaredArray.Length; i++)
-        {
-            Console.Write(squaredArray[i] + " ");
-        }
-        Console.WriteLine();
