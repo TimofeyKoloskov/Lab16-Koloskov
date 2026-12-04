@@ -52,41 +52,85 @@
 //     Console.WriteLine(grade);
 // }
 
-int[] GenerateScheduleSlots(int lessonsCount)
-{
-    int[] slots = new int[lessonsCount];
+// int[] GenerateScheduleSlots(int lessonsCount)
+// {
+//     int[] slots = new int[lessonsCount];
 
-    for (int i = 0; i < lessonsCount; i++)
-    {
-        slots[i] = i + 1;
-    }
+//     for (int i = 0; i < lessonsCount; i++)
+//     {
+//         slots[i] = i + 1;
+//     }
 
-    return slots;
-}
+//     return slots;
+// }
 
-int[] slots = GenerateScheduleSlots(6);
+// int[] slots = GenerateScheduleSlots(6);
 
-foreach (int slot in slots)
-{
-    Console.WriteLine(slot);
-}
+// foreach (int slot in slots)
+// {
+//     Console.WriteLine(slot);
+// }
 
-int[] GenerateEvenSlots(int lessonsCount)
-{
-    int[] parts = new int[lessonsCount];
+// int[] GenerateEvenSlots(int lessonsCount)
+// {
+//     int[] parts = new int[lessonsCount];
 
-    for (int i = 0; i < lessonsCount; i++)
-        if (i % 2 != 0)
-        {
-            parts[i] = i + 1;
-        }
+//     for (int i = 0; i < lessonsCount; i++)
+//         if (i % 2 != 0)
+//         {
+//             parts[i] = i + 1;
+//         }
 
-    return parts;
-}
+//     return parts;
+// }
 
-int[] parts = GenerateEvenSlots(6);
+// int[] parts = GenerateEvenSlots(6);
 
-foreach (int part in parts)
-{
-    Console.WriteLine(part);
-}
+// foreach (int part in parts)
+// {
+//     Console.WriteLine(part);
+// }
+
+// Console.Write("Введите N: ");
+// int n = int.Parse(Console.ReadLine());
+
+// int[] squares = new int[n];
+// for (int i = 0; i < n; i++)
+// {
+//     squares[i] = (i + 1) * (i + 1);
+// }
+
+// foreach (int value in squares)
+// {
+//     Console.WriteLine(value);
+// }
+
+// int[] numbers = { 3, -3, 4, -4 };
+// for (int i = 0; i < numbers.Length; i++)
+// {
+//     if (numbers[i] < 0)
+//     {
+//         numbers[i] = 0;
+//     }
+// }
+
+// foreach (int value in numbers)
+// {
+//     Console.Write(value + " ");
+// }
+
+// Console.Write("Введите свою фамилию: ");
+// string surname = Console.ReadLine()!.Trim();
+// if (string.IsNullOrEmpty(surname)) {
+// Console.WriteLine("Фамилия не введена. Завершение работы.");
+// return;
+// }
+// Random rnd = new(surname.GetHashCode() + DateTime.Now.DayOfYear);
+// var assigned = Enumerable.Range(1, 10)
+// .OrderBy(_ => rnd.Next())
+// .Take(2)
+// .OrderBy(x => x)
+// .ToList();
+// Console.WriteLine($"Задачи: №{assigned[0]} и №{assigned[1]}");
+
+int[] numbers = { 2, 3, 4, 5 };
