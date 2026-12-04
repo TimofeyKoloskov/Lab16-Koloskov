@@ -18,16 +18,75 @@
 // double average = (double)sum / grades.Length;
 // Console.WriteLine(average);
 
-int[] points = { 4, 7, 2, 9, 5 };
+// int[] points = { 4, 7, 2, 9, 5 };
 
-for (int i = 0; i < points.Length; i++)
+// for (int i = 0; i < points.Length; i++)
+// {
+//     if (points[i] < 10) {
+//     points[i] = points[i] + 1;
+//     }
+// }
+
+// foreach (int point in points)
+// {
+//     Console.WriteLine(point);
+// }
+
+// int[] grades = { 4, 5, 3, 5, 4, 2 };
+
+// for (int i = 0; i < grades.Length - 1; i++)
+// {
+//     for (int j = 0; j < grades.Length - 1 - i; j++)
+//     {
+//         if (grades[j] < grades[j + 1])
+//         {
+//             int temp = grades[j];
+//             grades[j] = grades[j + 1];
+//             grades[j + 1] = temp;
+//         }
+//     }
+// }
+
+// foreach (int grade in grades)
+// {
+//     Console.WriteLine(grade);
+// }
+
+int[] GenerateScheduleSlots(int lessonsCount)
 {
-    if (points[i] < 10) {
-    points[i] = points[i] + 1;
+    int[] slots = new int[lessonsCount];
+
+    for (int i = 0; i < lessonsCount; i++)
+    {
+        slots[i] = i + 1;
     }
+
+    return slots;
 }
 
-foreach (int point in points)
+int[] slots = GenerateScheduleSlots(6);
+
+foreach (int slot in slots)
 {
-    Console.WriteLine(point);
+    Console.WriteLine(slot);
+}
+
+int[] GenerateEvenSlots(int lessonsCount)
+{
+    int[] parts = new int[lessonsCount];
+
+    for (int i = 0; i < lessonsCount; i++)
+        if (i % 2 != 0)
+        {
+            parts[i] = i + 1;
+        }
+
+    return parts;
+}
+
+int[] parts = GenerateEvenSlots(6);
+
+foreach (int part in parts)
+{
+    Console.WriteLine(part);
 }
