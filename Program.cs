@@ -134,3 +134,41 @@
 // Console.WriteLine($"Задачи: №{assigned[0]} и №{assigned[1]}");
 
 int[] numbers = { 2, 3, 4, 5 };
+
+for (int i = 0; i < numbers.Length / 2; i++)
+{
+    int oppositeIndex = numbers.Length - 1 - i;
+    int temp = numbers[i];
+    numbers[i] = numbers[oppositeIndex];
+    numbers[oppositeIndex] = temp;
+}
+for (int i = 0; i < numbers.Length; i++)
+        {
+            Console.WriteLine(numbers[i] + " ");
+        }
+
+static int[] SquareAll(int[] numbers)
+    {
+        int[] result = new int[numbers.Length];
+        for (int i = 0; i < numbers.Length; i++)
+        {
+            result[i] = numbers[i] * numbers[i];
+        }
+        return result;
+    }
+
+
+int[] originalArray = { 1, 2, 3, 4, 5 };
+        int[] squaredArray = SquareAll(originalArray);
+
+        for (int i = 0; i < originalArray.Length; i++)
+        {
+            Console.Write(originalArray[i] + " ");
+        }
+        Console.WriteLine();
+
+        for (int i = 0; i < squaredArray.Length; i++)
+        {
+            Console.Write(squaredArray[i] + " ");
+        }
+        Console.WriteLine();
